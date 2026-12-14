@@ -1,0 +1,34 @@
+{
+    "name": "Serious Game B 1",
+    "description": "",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "config.ts",
+        "sprites.ts",
+        "audio.ts",
+        "world.ts",
+        "streams.ts",
+        "player.ts",
+        "critter.ts",
+        "Ui.ts",
+        "gameloop.ts",
+        "quiz.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.34",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "languageRestriction": "javascript-only"
+}
